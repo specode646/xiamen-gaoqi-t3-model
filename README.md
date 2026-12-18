@@ -8,7 +8,7 @@
 
 ## 在线浏览
 
-直接打开 [GitHub Pages 在线模型](https://duter646.github.io/xiamen-gaoqi-t3-model/)。首次访问需要下载约 76 MB 的 GLB 模型。
+直接打开 [GitHub Pages 在线模型](https://specode646.github.io/xiamen-gaoqi-t3-model/)。首次访问需要下载约 76 MB 的 GLB 模型。
 
 ## 功能
 
